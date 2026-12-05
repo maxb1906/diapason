@@ -1,4 +1,4 @@
-# Diapason (nom provisoire)
+# Diapason
 
 **Diagnostic audio et visio d'un poste Windows** — outil de la suite de dépannage **Casse**. Lecture seule, GPL-3.0, FR/NL/EN.
 
